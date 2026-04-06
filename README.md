@@ -68,3 +68,15 @@ npm start
 ## License
 
 [MIT](LICENSE)
+
+## About
+
+Glance is an AI-powered screen guide built with Electron and Claude Haiku. Take a screenshot, get instant AI-powered guidance and analysis.
+
+### Tech Stack
+- Electron + TypeScript
+- Claude Haiku API (Anthropic)
+- Tailwind CSS + Vite
+
+### License
+MIT
